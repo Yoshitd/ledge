@@ -45,3 +45,7 @@ Then open http://localhost:8000. You see a preview with sample data. The Mac fea
 - Look: the [Cutaway design system](https://github.com/Yoshitd/cutaway-design-system).
 - Matterhorn picture: made from a public-domain photo of about 1900, Library of Congress, LCCN 2001703299.
 - Bundled libraries: Tiptap, ProseMirror, linkifyjs, marked, Turndown and Readability. See `THIRD-PARTY-NOTICES.txt`.
+
+## Licence
+
+MIT. See `LICENSE`. The fonts and the bundled libraries keep their own licences. See `ds/fonts/LICENSES.txt` and `THIRD-PARTY-NOTICES.txt`.
